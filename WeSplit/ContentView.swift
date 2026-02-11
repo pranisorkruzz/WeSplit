@@ -16,7 +16,7 @@ struct ContentView: View {
     @State private var numberOfPeople = 2
     @State private var tipPercentage = 20
     
-    let tipPercentages = [10 , 15 , 20 , 25 , 0]
+    let tipPercentages = [10 , 15 , 20 , 30 , 0]
     
     var totalPerPerson: Double {
         let tipValue = checkAmount / 100 * tipSelection
